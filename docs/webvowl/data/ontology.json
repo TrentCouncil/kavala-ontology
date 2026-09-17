@@ -1,0 +1,3820 @@
+{
+  "_comment": "Created with OWL2VOWL (version 0.3.7), http://vowl.visualdataweb.org [Additional Information added by WebVOWL Exporter Version: 1.1.7]",
+  "header": {
+    "languages": [
+      "undefined",
+      "en"
+    ],
+    "baseIris": [
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns",
+      "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "http://www.w3.org/2002/07/owl",
+      "http://www.w3.org/2000/01/rdf-schema",
+      "https://ontome.net/ns/crmba",
+      "http://www.co-ode.org/ontologies/ont.owl",
+      "http://www.w3.org/2001/XMLSchema",
+      "http://www.cidoc-crm.org/cidoc-crm/CRMsci",
+      "http://www.cidoc-crm.org/cidoc-crm",
+      "http://www.cidoc-crm.org/extensions/crmarchaeo"
+    ],
+    "prefixList": {
+      "owl": "http://www.w3.org/2002/07/owl#",
+      "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+      "crmba": "https://ontome.net/ns/crmba/",
+      "dcterms": "http://purl.org/dc/terms/",
+      "skos": "http://www.w3.org/2004/02/skos/core#",
+      "xsd": "http://www.w3.org/2001/XMLSchema#",
+      "kavala-ontology": "http://www.semanticweb.org/int-act-project/kavala-ontology#",
+      "": "http://www.semanticweb.org/int-act-project/kavala-ontology#",
+      "xml": "http://www.w3.org/XML/1998/namespace",
+      "rdfs": "http://www.w3.org/2000/01/rdf-schema#"
+    },
+    "title": {
+      "undefined": "Kavala (Urban Heritage Ontology)"
+    },
+    "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+    "author": [
+      "INT-ACT UÉvora Team"
+    ],
+    "comments": {
+      "undefined": "This ontology makes use of CRMba, an extension of CIDOC-CRM designed to capture the stratigraphic and morphological changes of standing buildings over time."
+    },
+    "other": {
+      "license": [
+        {
+          "identifier": "license",
+          "language": "undefined",
+          "value": "https://creativecommons.org/licenses/by/4.0/",
+          "type": "label"
+        }
+      ],
+      "creator": [
+        {
+          "identifier": "creator",
+          "language": "undefined",
+          "value": "INT-ACT UÉvora Team",
+          "type": "label"
+        }
+      ],
+      "title": [
+        {
+          "identifier": "title",
+          "language": "undefined",
+          "value": "Kavala (Urban Heritage Ontology)",
+          "type": "label"
+        }
+      ]
+    }
+  },
+  "namespace": [],
+  "settings": {
+    "global": {
+      "zoom": "0.47",
+      "translation": [
+        286.75,
+        207.96
+      ],
+      "paused": false
+    },
+    "gravity": {
+      "classDistance": 200,
+      "datatypeDistance": 120
+    },
+    "filter": {
+      "checkBox": [
+        {
+          "id": "datatypeFilterCheckbox",
+          "checked": false
+        },
+        {
+          "id": "objectPropertyFilterCheckbox",
+          "checked": false
+        },
+        {
+          "id": "subclassFilterCheckbox",
+          "checked": false
+        },
+        {
+          "id": "disjointFilterCheckbox",
+          "checked": true
+        },
+        {
+          "id": "setoperatorFilterCheckbox",
+          "checked": false
+        }
+      ],
+      "degreeSliderValue": "2"
+    },
+    "modes": {
+      "checkBox": [
+        {
+          "id": "pickandpinModuleCheckbox",
+          "checked": false
+        },
+        {
+          "id": "nodescalingModuleCheckbox",
+          "checked": true
+        },
+        {
+          "id": "compactnotationModuleCheckbox",
+          "checked": false
+        },
+        {
+          "id": "colorexternalsModuleCheckbox",
+          "checked": true
+        }
+      ],
+      "colorSwitchState": false
+    }
+  },
+  "class": [
+    {
+      "id": "0",
+      "type": "owl:Class"
+    },
+    {
+      "id": "5",
+      "type": "owl:Class"
+    },
+    {
+      "id": "7",
+      "type": "owl:Class"
+    },
+    {
+      "id": "13",
+      "type": "owl:Class"
+    },
+    {
+      "id": "10",
+      "type": "owl:Class"
+    },
+    {
+      "id": "25",
+      "type": "owl:Class"
+    },
+    {
+      "id": "27",
+      "type": "owl:Class"
+    },
+    {
+      "id": "36",
+      "type": "owl:Class"
+    },
+    {
+      "id": "42",
+      "type": "owl:Class"
+    },
+    {
+      "id": "50",
+      "type": "owl:Class"
+    },
+    {
+      "id": "8",
+      "type": "owl:Class"
+    },
+    {
+      "id": "54",
+      "type": "owl:Class"
+    },
+    {
+      "id": "56",
+      "type": "owl:Class"
+    },
+    {
+      "id": "29",
+      "type": "owl:Class"
+    },
+    {
+      "id": "61",
+      "type": "owl:Class"
+    },
+    {
+      "id": "22",
+      "type": "owl:Class"
+    },
+    {
+      "id": "24",
+      "type": "owl:Class"
+    },
+    {
+      "id": "69",
+      "type": "owl:Class"
+    },
+    {
+      "id": "71",
+      "type": "owl:Class"
+    },
+    {
+      "id": "9",
+      "type": "owl:Class"
+    },
+    {
+      "id": "80",
+      "type": "owl:Class"
+    },
+    {
+      "id": "83",
+      "type": "owl:Class"
+    },
+    {
+      "id": "84",
+      "type": "owl:Class"
+    },
+    {
+      "id": "4",
+      "type": "owl:Class"
+    },
+    {
+      "id": "21",
+      "type": "owl:Class"
+    },
+    {
+      "id": "87",
+      "type": "owl:Class"
+    },
+    {
+      "id": "89",
+      "type": "owl:Class"
+    },
+    {
+      "id": "31",
+      "type": "owl:Class"
+    },
+    {
+      "id": "106",
+      "type": "owl:Class"
+    },
+    {
+      "id": "81",
+      "type": "owl:Class"
+    },
+    {
+      "id": "47",
+      "type": "owl:Class"
+    },
+    {
+      "id": "113",
+      "type": "owl:Class"
+    },
+    {
+      "id": "116",
+      "type": "owl:Class"
+    },
+    {
+      "id": "37",
+      "type": "owl:Class"
+    },
+    {
+      "id": "119",
+      "type": "owl:Class"
+    },
+    {
+      "id": "35",
+      "type": "owl:Class"
+    },
+    {
+      "id": "3",
+      "type": "owl:Class"
+    },
+    {
+      "id": "14",
+      "type": "owl:Class"
+    },
+    {
+      "id": "76",
+      "type": "owl:Class"
+    },
+    {
+      "id": "88",
+      "type": "owl:Class"
+    },
+    {
+      "id": "92",
+      "type": "owl:Class"
+    },
+    {
+      "id": "94",
+      "type": "owl:Class"
+    },
+    {
+      "id": "6",
+      "type": "owl:Class"
+    },
+    {
+      "id": "49",
+      "type": "owl:Class"
+    },
+    {
+      "id": "51",
+      "type": "owl:Class"
+    },
+    {
+      "id": "149",
+      "type": "owl:Class"
+    },
+    {
+      "id": "79",
+      "type": "owl:Class"
+    },
+    {
+      "id": "137",
+      "type": "owl:Class"
+    },
+    {
+      "id": "55",
+      "type": "owl:Class"
+    },
+    {
+      "id": "91",
+      "type": "owl:Class"
+    },
+    {
+      "id": "33",
+      "type": "owl:Class"
+    },
+    {
+      "id": "1",
+      "type": "owl:Class"
+    },
+    {
+      "id": "41",
+      "type": "owl:Class"
+    },
+    {
+      "id": "38",
+      "type": "owl:Class"
+    },
+    {
+      "id": "43",
+      "type": "owl:Class"
+    },
+    {
+      "id": "90",
+      "type": "owl:Class"
+    },
+    {
+      "id": "164",
+      "type": "rdfs:Datatype"
+    },
+    {
+      "id": "121",
+      "type": "owl:Thing"
+    },
+    {
+      "id": "115",
+      "type": "owl:Thing"
+    },
+    {
+      "id": "122",
+      "type": "rdfs:Literal"
+    },
+    {
+      "id": "32",
+      "type": "owl:Class"
+    },
+    {
+      "id": "44",
+      "type": "owl:Class"
+    },
+    {
+      "id": "95",
+      "type": "owl:Class"
+    },
+    {
+      "id": "78",
+      "type": "owl:Class"
+    },
+    {
+      "id": "19",
+      "type": "owl:Class"
+    },
+    {
+      "id": "135",
+      "type": "rdfs:Datatype"
+    },
+    {
+      "id": "93",
+      "type": "owl:Class"
+    },
+    {
+      "id": "154",
+      "type": "owl:Class"
+    },
+    {
+      "id": "12",
+      "type": "owl:Class"
+    },
+    {
+      "id": "18",
+      "type": "owl:Class"
+    },
+    {
+      "id": "103",
+      "type": "owl:Class"
+    },
+    {
+      "id": "11",
+      "type": "owl:Class"
+    },
+    {
+      "id": "26",
+      "type": "owl:Class"
+    },
+    {
+      "id": "30",
+      "type": "owl:Class"
+    },
+    {
+      "id": "155",
+      "type": "owl:Class"
+    },
+    {
+      "id": "100",
+      "type": "owl:Class"
+    },
+    {
+      "id": "16",
+      "type": "owl:Class"
+    },
+    {
+      "id": "171",
+      "type": "owl:Class"
+    }
+  ],
+  "classAttribute": [
+    {
+      "id": "0",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Historical_Site",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "Historical_Site",
+        "undefined": "Historical Site"
+      },
+      "comment": {
+        "undefined": "A place of significance recognised for its historical value"
+      },
+      "individuals": [
+        {
+          "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Panagia_Old_Town",
+          "labels": {
+            "IRI-based": "Panagia_Old_Town"
+          }
+        },
+        {
+          "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Halil_Bey_Mosque",
+          "labels": {
+            "IRI-based": "Halil_Bey_Mosque"
+          }
+        },
+        {
+          "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Aqueduct",
+          "labels": {
+            "IRI-based": "Aqueduct"
+          }
+        },
+        {
+          "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Mehmet_Ali_Pasha_House",
+          "labels": {
+            "IRI-based": "Mehmet_Ali_Pasha_House"
+          }
+        },
+        {
+          "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Kavala_Fortress",
+          "labels": {
+            "IRI-based": "Kavala_Fortress"
+          }
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#E79_Part_Addition",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "E79_Part_Addition"
+      },
+      "individuals": [
+        {
+          "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Fortress_Ottoman_Addition",
+          "labels": {
+            "IRI-based": "Fortress_Ottoman_Addition"
+          }
+        },
+        {
+          "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Mosque_Ottoman_Addition",
+          "labels": {
+            "IRI-based": "Mosque_Ottoman_Addition"
+          }
+        },
+        {
+          "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#House_Construction_Addition",
+          "labels": {
+            "IRI-based": "House_Construction_Addition"
+          }
+        },
+        {
+          "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Aqueduct_Ottoman_Addition",
+          "labels": {
+            "IRI-based": "Aqueduct_Ottoman_Addition"
+          }
+        }
+      ],
+      "pos": [
+        533.54,
+        52.5
+      ]
+    },
+    {
+      "id": "7",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#E53_Place",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "E53_Place"
+      },
+      "pos": [
+        1335.14,
+        945.39
+      ]
+    },
+    {
+      "id": "13",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#RuralLandscape",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "RuralLandscape",
+        "undefined": "Rural Landscape"
+      },
+      "comment": {
+        "undefined": "A field characterized by green areas with diverse vegetation"
+      },
+      "pos": [
+        2358.74,
+        1332.08
+      ]
+    },
+    {
+      "id": "10",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#District",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "District",
+        "undefined": "District"
+      },
+      "comment": {
+        "undefined": "A subdivision of a region that can encompass multiple municipalities within boundaries"
+      }
+    },
+    {
+      "id": "25",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Soundscape",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "Soundscape",
+        "undefined": "Soundscape"
+      },
+      "comment": {
+        "undefined": "Set of sounds typical from an environment"
+      },
+      "pos": [
+        1773.7,
+        715.29
+      ]
+    },
+    {
+      "id": "27",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#NaturalSoundscape",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "NaturalSoundscape",
+        "undefined": "Natural Soundscape"
+      },
+      "comment": {
+        "undefined": "Sounds of nature in its characteristic environment"
+      },
+      "pos": [
+        1948.44,
+        344.39
+      ]
+    },
+    {
+      "id": "36",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#E39_Actor",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "E39_Actor"
+      },
+      "pos": [
+        1253.4,
+        608.99
+      ]
+    },
+    {
+      "id": "42",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#E71_Human-Made_Thing",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "E71_Human-Made_Thing"
+      },
+      "pos": [
+        439.53,
+        424.45
+      ]
+    },
+    {
+      "id": "50",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#E4_Period",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "E4_Period"
+      },
+      "pos": [
+        695,
+        1474.19
+      ]
+    },
+    {
+      "id": "8",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#E1_CRM_Entity",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "E1_CRM_Entity"
+      },
+      "pos": [
+        844.61,
+        711.3
+      ]
+    },
+    {
+      "id": "54",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Narrative",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "Narrative",
+        "undefined": "Narrative"
+      },
+      "comment": {
+        "undefined": "A story/saying that transmits meaning, sentiments and significant memories of a specific place"
+      }
+    },
+    {
+      "id": "56",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#TouristicSite",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "TouristicSite",
+        "undefined": "Touristic Site"
+      },
+      "comment": {
+        "undefined": "A natural or cultural location open to\nthe public for recreational, educational,\nor aesthetic purposes"
+      },
+      "individuals": [
+        {
+          "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Panagia_Old_Town",
+          "labels": {
+            "IRI-based": "Panagia_Old_Town"
+          }
+        }
+      ]
+    },
+    {
+      "id": "29",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#E24_Physical_Human-Made_Thing",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "E24_Physical_Human-Made_Thing"
+      },
+      "pos": [
+        226.92,
+        783.7
+      ]
+    },
+    {
+      "id": "61",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Climate",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "Climate",
+        "undefined": "Climate"
+      },
+      "comment": {
+        "undefined": "A feature regarding weather conditions"
+      },
+      "individuals": [
+        {
+          "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Mediterrenean_Climate",
+          "labels": {
+            "IRI-based": "Mediterrenean_Climate"
+          }
+        }
+      ],
+      "pos": [
+        1759.41,
+        905.62
+      ]
+    },
+    {
+      "id": "22",
+      "iri": "https://ontome.net/ns/crmba/B2_Morphological_Building_Section",
+      "baseIri": "https://ontome.net/ns/crmba",
+      "label": {
+        "IRI-based": "B2_Morphological_Building_Section"
+      },
+      "attributes": [
+        "external"
+      ],
+      "comment": {
+        "undefined": "This class comprises instances of man-made things that are considered functional units for the whole building (e.g. rooms, foundations, roof, and so forth). A B2 is a geometric feature with volume and is a Spacetime Volume (E92). A B2 is composed of (P46) parts that are completely filled with matter (B3 Filled Morphological Building Section), which confines (AP12) empty spaces (B4 Empty Morphological Building Section) that are the result of the intentional disposition of a set of B3."
+      },
+      "individuals": [
+        {
+          "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Aqueduct_Arches",
+          "labels": {
+            "IRI-based": "Aqueduct_Arches"
+          }
+        },
+        {
+          "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Mosque_Prayer_Space",
+          "labels": {
+            "IRI-based": "Mosque_Prayer_Space"
+          }
+        },
+        {
+          "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#House_Harem",
+          "labels": {
+            "IRI-based": "House_Harem"
+          }
+        },
+        {
+          "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#House_Selamlik",
+          "labels": {
+            "IRI-based": "House_Selamlik"
+          }
+        },
+        {
+          "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Mosque_Dome",
+          "labels": {
+            "IRI-based": "Mosque_Dome"
+          }
+        },
+        {
+          "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Fortress_Walls",
+          "labels": {
+            "IRI-based": "Fortress_Walls"
+          }
+        }
+      ],
+      "pos": [
+        67.05,
+        170
+      ]
+    },
+    {
+      "id": "24",
+      "iri": "https://ontome.net/ns/crmba/B3_Filled_Morphological_Building_Section",
+      "baseIri": "https://ontome.net/ns/crmba",
+      "label": {
+        "IRI-based": "B3_Filled_Morphological_Building_Section"
+      },
+      "attributes": [
+        "external"
+      ],
+      "comment": {
+        "undefined": "This class comprises instances of man-made things that are completely filled with matter. Instances of Filled Morphological Building Section are components of the functional units of a built work. These elements like walls, floors and ceilings have properties such as dimensions, material etc. The intentional disposition of a set of B3 defines portions of space that are completely void, e.g. a window, a doorway and so forth."
+      },
+      "individuals": [
+        {
+          "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Fortress_Towers",
+          "labels": {
+            "IRI-based": "Fortress_Towers"
+          }
+        },
+        {
+          "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#House_Hamam",
+          "labels": {
+            "IRI-based": "House_Hamam"
+          }
+        },
+        {
+          "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Fortress_Bastion",
+          "labels": {
+            "IRI-based": "Fortress_Bastion"
+          }
+        },
+        {
+          "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Aqueduct_Pillars",
+          "labels": {
+            "IRI-based": "Aqueduct_Pillars"
+          }
+        },
+        {
+          "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Mosque_Minaret_Base",
+          "labels": {
+            "IRI-based": "Mosque_Minaret_Base"
+          }
+        }
+      ],
+      "pos": [
+        -208.22,
+        537.63
+      ]
+    },
+    {
+      "id": "69",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Patron/Promoter",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "Patron/Promoter",
+        "undefined": "Patron/Promoter"
+      },
+      "comment": {
+        "undefined": "An individual that funds, comissions or sponsors the construction of a site"
+      },
+      "individuals": [
+        {
+          "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Suleiman_the_Magnificent",
+          "labels": {
+            "IRI-based": "Suleiman_the_Magnificent"
+          }
+        },
+        {
+          "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Mehmet_Ali_Pasha",
+          "labels": {
+            "IRI-based": "Mehmet_Ali_Pasha"
+          }
+        },
+        {
+          "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Halil_Bey",
+          "labels": {
+            "IRI-based": "Halil_Bey"
+          }
+        }
+      ]
+    },
+    {
+      "id": "71",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#UrbanLandscape",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "UrbanLandscape",
+        "undefined": "Urban Landscape"
+      },
+      "comment": {
+        "undefined": "This type of landscape refers to a space like a city that contains physical and visual elements built by humans"
+      },
+      "pos": [
+        2503.57,
+        791.47
+      ]
+    },
+    {
+      "id": "9",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Region",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "Region",
+        "undefined": "Region"
+      },
+      "comment": {
+        "undefined": "A geographical unit that can aggregate multiple districts"
+      },
+      "individuals": [
+        {
+          "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Eastern_Macedonia_and_Thrace",
+          "labels": {
+            "IRI-based": "Eastern_Macedonia_and_Thrace"
+          }
+        }
+      ]
+    },
+    {
+      "id": "80",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Purpose",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "Purpose",
+        "undefined": "Purpose"
+      },
+      "comment": {
+        "undefined": "Used to specify the function of a specific historical site"
+      },
+      "individuals": [
+        {
+          "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Fortress_Heritage_Function",
+          "labels": {
+            "IRI-based": "Fortress_Heritage_Function"
+          }
+        },
+        {
+          "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#House_Residential_Function",
+          "labels": {
+            "IRI-based": "House_Residential_Function"
+          }
+        },
+        {
+          "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Aqueduct_Water_Function",
+          "labels": {
+            "IRI-based": "Aqueduct_Water_Function"
+          }
+        },
+        {
+          "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#House_Museum_Function",
+          "labels": {
+            "IRI-based": "House_Museum_Function"
+          }
+        },
+        {
+          "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Mosque_Music_Function",
+          "labels": {
+            "IRI-based": "Mosque_Music_Function"
+          }
+        },
+        {
+          "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Mosque_Religious_Function",
+          "labels": {
+            "IRI-based": "Mosque_Religious_Function"
+          }
+        },
+        {
+          "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Mosque_Cultural_Function",
+          "labels": {
+            "IRI-based": "Mosque_Cultural_Function"
+          }
+        },
+        {
+          "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Fortress_Military_Function",
+          "labels": {
+            "IRI-based": "Fortress_Military_Function"
+          }
+        }
+      ],
+      "pos": [
+        -200.85,
+        -24.26
+      ]
+    },
+    {
+      "id": "83",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Demonstrator",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "Demonstrator",
+        "undefined": "Demonstrator"
+      },
+      "comment": {
+        "undefined": "A prototype or tool created to showcase a concept or functionality"
+      }
+    },
+    {
+      "id": "84",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#E19_Physical_Object",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "E19_Physical_Object"
+      }
+    },
+    {
+      "id": "4",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#E94_Space_Primitive",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "E94_Space_Primitive"
+      },
+      "pos": [
+        1228.2,
+        767.64
+      ]
+    },
+    {
+      "id": "21",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#E80_Part_Removal",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "E80_Part_Removal"
+      },
+      "individuals": [
+        {
+          "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Mosque_Minaret_Removal",
+          "labels": {
+            "IRI-based": "Mosque_Minaret_Removal"
+          }
+        },
+        {
+          "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Mosque_Church_Removal",
+          "labels": {
+            "IRI-based": "Mosque_Church_Removal"
+          }
+        },
+        {
+          "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Fortress_Byzantine_Destruction",
+          "labels": {
+            "IRI-based": "Fortress_Byzantine_Destruction"
+          }
+        }
+      ],
+      "pos": [
+        459.17,
+        29.47
+      ]
+    },
+    {
+      "id": "87",
+      "iri": "https://ontome.net/ns/crmba/B4_Empty_Morphological_Building_Section",
+      "baseIri": "https://ontome.net/ns/crmba",
+      "label": {
+        "IRI-based": "B4_Empty_Morphological_Building_Section"
+      },
+      "attributes": [
+        "external"
+      ],
+      "comment": {
+        "undefined": "This class comprises identifiable features that are physically attached to particular physical objects. Instances of B4 Empty Morphological Building Section are components of the functional units that form a built work.\nExample of B4 are the empty spaces that are formed by their surrounding walls, floors and ceiling. Empty spaces are fundamental elements in modelling environments like BIM that need to have explicit space objects where the spaces are formed by the surrounding objects (Underwood et al. 2009). Instances of B4 are portions of the space resulting from the intentional disposition in the space of a set of Filled Morphological Building Sections. The void space must be intentionally obtained to serve a function for the building."
+      },
+      "individuals": [
+        {
+          "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#House_Doorways",
+          "labels": {
+            "IRI-based": "House_Doorways"
+          }
+        },
+        {
+          "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Fortress_Gates",
+          "labels": {
+            "IRI-based": "Fortress_Gates"
+          }
+        },
+        {
+          "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Mosque_Entrance",
+          "labels": {
+            "IRI-based": "Mosque_Entrance"
+          }
+        },
+        {
+          "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Aqueduct_Openings",
+          "labels": {
+            "IRI-based": "Aqueduct_Openings"
+          }
+        }
+      ]
+    },
+    {
+      "id": "89",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#E31_Document",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "E31_Document"
+      },
+      "pos": [
+        1006.06,
+        -859.87
+      ]
+    },
+    {
+      "id": "31",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#SoundsOfTheWindBlowing",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "SoundsOfTheWindBlowing",
+        "undefined": "Wind blowing sounds"
+      },
+      "comment": {
+        "undefined": "The sounds of the wind blowing"
+      }
+    },
+    {
+      "id": "106",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#CulturalLandscapeSite",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "CulturalLandscapeSite",
+        "undefined": "Cultural Landscape Site"
+      },
+      "comment": {
+        "undefined": "A landscape that has been shaped or symbolically interpreted through cultural practices, beliefs, or artistic representation"
+      }
+    },
+    {
+      "id": "81",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#E55_Type",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "E55_Type"
+      },
+      "pos": [
+        186.92,
+        -294
+      ]
+    },
+    {
+      "id": "47",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#E2_Temporal_Entity",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "E2_Temporal_Entity"
+      },
+      "pos": [
+        662.91,
+        1126.81
+      ]
+    },
+    {
+      "id": "113",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Overseer",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "Overseer",
+        "undefined": "Overseer"
+      },
+      "comment": {
+        "undefined": "An individual responsible for supervising or directing the execution of a construction on behalf of a patron"
+      },
+      "individuals": [
+        {
+          "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Pargali_Ibrahim_Pasha",
+          "labels": {
+            "IRI-based": "Pargali_Ibrahim_Pasha"
+          }
+        }
+      ]
+    },
+    {
+      "id": "116",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#E89_Propositional_Object",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "E89_Propositional_Object"
+      },
+      "pos": [
+        965.03,
+        32.03
+      ]
+    },
+    {
+      "id": "37",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#E21_Person",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "E21_Person"
+      },
+      "pos": [
+        1606.68,
+        398.01
+      ]
+    },
+    {
+      "id": "119",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Interview",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "Interview",
+        "undefined": "Interview"
+      },
+      "comment": {
+        "undefined": "Conversations capturing personal or collective testimonies"
+      }
+    },
+    {
+      "id": "35",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#E52_TimeSpan",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "E52_TimeSpan"
+      },
+      "individuals": [
+        {
+          "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#1780–1790",
+          "labels": {
+            "IRI-based": "1780–1790"
+          }
+        },
+        {
+          "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#1530s",
+          "labels": {
+            "IRI-based": "1530s"
+          }
+        },
+        {
+          "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#1425",
+          "labels": {
+            "IRI-based": "1425"
+          }
+        },
+        {
+          "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#1520–1530",
+          "labels": {
+            "IRI-based": "1520–1530"
+          }
+        }
+      ],
+      "pos": [
+        1051.76,
+        1195.22
+      ]
+    },
+    {
+      "id": "3",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Coordinates",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "Coordinates",
+        "undefined": "Coordinates"
+      },
+      "comment": {
+        "undefined": "A specific location in space"
+      },
+      "individuals": [
+        {
+          "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#40.933333,_24.4",
+          "labels": {
+            "IRI-based": "40.933333,_24.4"
+          }
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#CulturalLandscape",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "CulturalLandscape",
+        "undefined": "Cultural Landscape"
+      },
+      "comment": {
+        "undefined": "A landscape containing features made by humans. It can be protected as a cultural heritage site"
+      },
+      "pos": [
+        2221.69,
+        1011.78
+      ]
+    },
+    {
+      "id": "76",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Construction",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "Construction",
+        "undefined": "Construction"
+      },
+      "comment": {
+        "undefined": "The construction of a specific site"
+      },
+      "individuals": [
+        {
+          "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Construction_of_Mehmet_Ali_Pasha_House",
+          "labels": {
+            "IRI-based": "Construction_of_Mehmet_Ali_Pasha_House"
+          }
+        },
+        {
+          "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Construction_of_Aqueduct",
+          "labels": {
+            "IRI-based": "Construction_of_Aqueduct"
+          }
+        },
+        {
+          "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Construction_of_Kavala_Fortress",
+          "labels": {
+            "IRI-based": "Construction_of_Kavala_Fortress"
+          }
+        },
+        {
+          "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Construction_of_Halil_Bey_Mosque",
+          "labels": {
+            "IRI-based": "Construction_of_Halil_Bey_Mosque"
+          }
+        }
+      ],
+      "pos": [
+        930.16,
+        1567.68
+      ]
+    },
+    {
+      "id": "88",
+      "iri": "http://www.cidoc-crm.org/cidoc-crm/CRMsci/S20_Rigid_Physical_Feature",
+      "baseIri": "http://www.cidoc-crm.org/cidoc-crm/CRMsci",
+      "label": {
+        "IRI-based": "S20_Rigid_Physical_Feature"
+      },
+      "attributes": [
+        "external"
+      ],
+      "comment": {
+        "undefined": "This class comprises identifiable features that are physically attached in an integral way to particular physical objects. An instance of S20 Physical Feature also represents the place it occupies with respect to the surrounding matter. More precisely, it is the maximal real volume in space that an instance of S20 Physical Feature is occupying during its lifetime with respect to the default reference space relative to which the feature is at rest. In cases of features on or in the surface of earth, the default reference is typically fixed to the closer environment of the tectonic plate or sea floor. In cases of features on mobile objects, the reference space is typically fixed to the geometry of the bearing object.\nInstances of E26 Physical Feature share many of the attributes of instances of E19 Physical Object. They may have a one-, two- or three-dimensional geometric extent, but there are no natural borders that separate them completely in an objective way from the carrier objects. For example, a doorway is a feature but the door itself, being attached by hinges, is not.\nInstances of E26 Physical Feature can be features in a narrower sense, such as scratches, holes, reliefs, surface colors, reflection zones in an opal crystal or a density change in a piece of wood. In the wider sense, they are portions of particular objects with partially imaginary borders, such as the core of the Earth, an area of property on the surface of the Earth, a landscape or the head of a contiguous marble statue. They can be measured and dated, and it is sometimes possible to state who or what is or was responsible for them. They cannot be separated from the carrier object, but a segment of the carrier object may be identified (or sometimes removed) carrying the complete feature.\nThis definition coincides with the definition of \"fiat objects\" (Smith and Varzi, 2000, pp.401-420), with the exception of aggregates of “bona fide objects”."
+      }
+    },
+    {
+      "id": "92",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#3DModel",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "3DModel",
+        "undefined": "3D Model"
+      },
+      "comment": {
+        "undefined": "3D model files"
+      }
+    },
+    {
+      "id": "94",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Text",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "Text",
+        "undefined": "Text"
+      },
+      "comment": {
+        "undefined": "The written files of the interviews"
+      }
+    },
+    {
+      "id": "6",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#E11_Modification",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "E11_Modification"
+      },
+      "pos": [
+        615.65,
+        444.18
+      ]
+    },
+    {
+      "id": "49",
+      "iri": "http://www.cidoc-crm.org/cidoc-crm/E92_Spacetime_Volume",
+      "baseIri": "http://www.cidoc-crm.org/cidoc-crm",
+      "label": {
+        "IRI-based": "E92_Spacetime_Volume"
+      },
+      "attributes": [
+        "external"
+      ],
+      "pos": [
+        193.62,
+        897.28
+      ]
+    },
+    {
+      "id": "51",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#E7_Activity",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "E7_Activity"
+      },
+      "pos": [
+        934.04,
+        1070.99
+      ]
+    },
+    {
+      "id": "149",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Institution",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "Institution",
+        "undefined": "Institution"
+      },
+      "comment": {
+        "undefined": "An organised body responsible for research, preservation, or management of cultural/natural heritage"
+      }
+    },
+    {
+      "id": "79",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#E90_Symbolic_Object",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "E90_Symbolic_Object"
+      },
+      "pos": [
+        1126.48,
+        -329.51
+      ]
+    },
+    {
+      "id": "137",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#NaturalLandscape",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "NaturalLandscape",
+        "undefined": "Natural Landscape"
+      },
+      "comment": {
+        "undefined": "The natural landscape of a region"
+      }
+    },
+    {
+      "id": "55",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#E33_Linguistic_Object",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "E33_Linguistic_Object"
+      },
+      "pos": [
+        710.98,
+        -841.82
+      ]
+    },
+    {
+      "id": "91",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#App",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "App",
+        "undefined": "App"
+      },
+      "comment": {
+        "undefined": "A software application designed to guide or assist users, often in cultural or educational contexts"
+      }
+    },
+    {
+      "id": "33",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#BirdSounds",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "BirdSounds",
+        "undefined": "Bird Sounds"
+      }
+    },
+    {
+      "id": "1",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#E27_Site",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "E27_Site"
+      },
+      "pos": [
+        1687.36,
+        1439.34
+      ]
+    },
+    {
+      "id": "41",
+      "iri": "https://ontome.net/ns/crmba/B1_Built_Work",
+      "baseIri": "https://ontome.net/ns/crmba",
+      "label": {
+        "IRI-based": "B1_Built_Work"
+      },
+      "attributes": [
+        "external"
+      ],
+      "comment": {
+        "undefined": "This class comprises instances of man-made things such as freestanding buildings, components of buildings, and complexes of buildings. It refers to man-made environments, typically large enough for humans to enter, serving a practical purpose, being relatively permanent and stable (AAT). Instances of built works are composed of parts that share an aspect of role, which often perform a distinct function."
+      },
+      "individuals": [
+        {
+          "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Halil_Bey_Mosque",
+          "labels": {
+            "IRI-based": "Halil_Bey_Mosque"
+          }
+        },
+        {
+          "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Aqueduct",
+          "labels": {
+            "IRI-based": "Aqueduct"
+          }
+        },
+        {
+          "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Mehmet_Ali_Pasha_House",
+          "labels": {
+            "IRI-based": "Mehmet_Ali_Pasha_House"
+          }
+        },
+        {
+          "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Kavala_Fortress",
+          "labels": {
+            "IRI-based": "Kavala_Fortress"
+          }
+        }
+      ],
+      "pos": [
+        -127.55,
+        505.07
+      ]
+    },
+    {
+      "id": "38",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#E74_Group",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "E74_Group"
+      },
+      "pos": [
+        1504.48,
+        280.47
+      ]
+    },
+    {
+      "id": "43",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#E70_Thing",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "E70_Thing"
+      },
+      "pos": [
+        403.39,
+        931.31
+      ]
+    },
+    {
+      "id": "90",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Audio",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "Audio",
+        "undefined": "Audio"
+      },
+      "comment": {
+        "undefined": "Audio files"
+      }
+    },
+    {
+      "id": "164",
+      "iri": "http://www.w3.org/2001/XMLSchema#anyURI",
+      "baseIri": "http://www.w3.org/2001/XMLSchema",
+      "label": {
+        "IRI-based": "anyURI"
+      },
+      "attributes": [
+        "datatype"
+      ]
+    },
+    {
+      "id": "121",
+      "iri": "http://www.w3.org/2002/07/owl#Thing",
+      "baseIri": "http://owl2vowl.de",
+      "label": {
+        "undefined": "Thing"
+      }
+    },
+    {
+      "id": "115",
+      "iri": "http://www.w3.org/2002/07/owl#Thing",
+      "baseIri": "http://owl2vowl.de",
+      "label": {
+        "undefined": "Thing"
+      }
+    },
+    {
+      "id": "122",
+      "iri": "http://www.w3.org/2000/01/rdf-schema#Literal",
+      "label": "Literal",
+      "attributes": [
+        "datatype"
+      ]
+    },
+    {
+      "id": "32",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#SoundsOfTheTreeBranches",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "SoundsOfTheTreeBranches",
+        "undefined": "Tree Branch sounds"
+      },
+      "comment": {
+        "undefined": "The sounds of tree Branches moving"
+      }
+    },
+    {
+      "id": "44",
+      "iri": "http://www.co-ode.org/ontologies/ont.owl#E28_Conceptual_Object",
+      "baseIri": "http://www.co-ode.org/ontologies/ont.owl",
+      "label": {
+        "IRI-based": "E28_Conceptual_Object"
+      },
+      "attributes": [
+        "external"
+      ],
+      "pos": [
+        637.91,
+        -143.34
+      ]
+    },
+    {
+      "id": "95",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Video",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "Video",
+        "undefined": "Video"
+      },
+      "comment": {
+        "undefined": "Video files"
+      }
+    },
+    {
+      "id": "78",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#E73_Information_Object",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "E73_Information_Object"
+      },
+      "pos": [
+        883.64,
+        -505.34
+      ]
+    },
+    {
+      "id": "19",
+      "iri": "https://ontome.net/ns/crmba/B5_Stratigraphic_Building_Unit",
+      "baseIri": "https://ontome.net/ns/crmba",
+      "label": {
+        "IRI-based": "B5_Stratigraphic_Building_Unit"
+      },
+      "attributes": [
+        "external"
+      ],
+      "comment": {
+        "undefined": "This class comprises instances of physical things that represents the minimal construction unit of a built work. The B5 Stratigraphic Building Unit is a constituent part of a B2 Morphological Building Section. The Stratigraphic Building Unit (B5) represents a single evidence of human activity intentionally performed on the building: e.g. the presence of mortar, vestments or any of the discontinuities of matter that can be observed on a wall surface. The term constituency is used within the model with the meaning: “the status of being a constituent part”.\nInstances of Stratigraphic Building Unit are, for example, a single wall or the various architectonic components that constitute the Morphologic Building Section."
+      },
+      "individuals": [
+        {
+          "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Fortress_Byzantine_Phase",
+          "labels": {
+            "IRI-based": "Fortress_Byzantine_Phase"
+          }
+        },
+        {
+          "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Mosque_Minaret_SBU",
+          "labels": {
+            "IRI-based": "Mosque_Minaret_SBU"
+          }
+        },
+        {
+          "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Fortress_Ottoman_Phase",
+          "labels": {
+            "IRI-based": "Fortress_Ottoman_Phase"
+          }
+        },
+        {
+          "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Aqueduct_Roman_Phase",
+          "labels": {
+            "IRI-based": "Aqueduct_Roman_Phase"
+          }
+        },
+        {
+          "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Mosque_Church_Phase",
+          "labels": {
+            "IRI-based": "Mosque_Church_Phase"
+          }
+        },
+        {
+          "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Mosque_Ottoman_Phase",
+          "labels": {
+            "IRI-based": "Mosque_Ottoman_Phase"
+          }
+        },
+        {
+          "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Aqueduct_Ottoman_Phase",
+          "labels": {
+            "IRI-based": "Aqueduct_Ottoman_Phase"
+          }
+        }
+      ],
+      "pos": [
+        -214.66,
+        81.15
+      ]
+    },
+    {
+      "id": "135",
+      "iri": "http://www.w3.org/2001/XMLSchema#string",
+      "baseIri": "http://www.w3.org/2001/XMLSchema",
+      "label": {
+        "IRI-based": "string"
+      },
+      "attributes": [
+        "datatype"
+      ]
+    },
+    {
+      "id": "93",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Image",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "Image",
+        "undefined": "Image"
+      },
+      "comment": {
+        "undefined": "Image files"
+      }
+    },
+    {
+      "id": "154",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#CulturalHeritageSite",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "CulturalHeritageSite",
+        "undefined": "Cultural Heritage Site"
+      },
+      "comment": {
+        "undefined": "A place of significance recognised for its enduring cultural, symbolic, or historical\nvalue"
+      },
+      "individuals": [
+        {
+          "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Panagia_Old_Town",
+          "labels": {
+            "IRI-based": "Panagia_Old_Town"
+          }
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Parish",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "Parish",
+        "undefined": "Parish"
+      },
+      "comment": {
+        "undefined": "A minor administrative division, sub part of Municipalities"
+      }
+    },
+    {
+      "id": "18",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#E12_Production",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "E12_Production"
+      },
+      "pos": [
+        175.02,
+        36.39
+      ]
+    },
+    {
+      "id": "103",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#OcupationOrUsage",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "OcupationOrUsage",
+        "undefined": "Occupation or Usage"
+      },
+      "comment": {
+        "undefined": "The human usage or inhabitation of a site over a period of time"
+      },
+      "pos": [
+        1099.78,
+        1544.48
+      ]
+    },
+    {
+      "id": "11",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Municipality",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "Municipality",
+        "undefined": "Municipality"
+      },
+      "comment": {
+        "undefined": "The second-level administrative division after the district, with its own jurisdiction and local government"
+      },
+      "individuals": [
+        {
+          "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Kavala_Municipality",
+          "labels": {
+            "IRI-based": "Kavala_Municipality"
+          }
+        }
+      ]
+    },
+    {
+      "id": "26",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#E26_Physical_Feature",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "E26_Physical_Feature"
+      },
+      "pos": [
+        1443.7,
+        1118.61
+      ]
+    },
+    {
+      "id": "30",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#OtherSounds",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "OtherSounds",
+        "undefined": "Other sounds"
+      },
+      "comment": {
+        "undefined": "Different sounds besides the main ones"
+      }
+    },
+    {
+      "id": "155",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#SpiritualOrRitualSite",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "SpiritualOrRitualSite",
+        "undefined": "Spiritual or Ritual Site"
+      },
+      "comment": {
+        "undefined": "A natural or designated location historically or symbolically associated with ritualistic, spiritual, or religious practices"
+      }
+    },
+    {
+      "id": "100",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Landscape",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "Landscape",
+        "undefined": "Landscape"
+      },
+      "comment": {
+        "undefined": "Landscape includes physical and natural elements, as well as human elements such as built structures"
+      },
+      "pos": [
+        1817.6,
+        1080.95
+      ]
+    },
+    {
+      "id": "16",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#E18_Physical_Thing",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "E18_Physical_Thing"
+      },
+      "pos": [
+        793.37,
+        1083.98
+      ]
+    },
+    {
+      "id": "171",
+      "iri": "http://www.cidoc-crm.org/extensions/crmarchaeo/A2_Stratigraphic_Volume_Unit",
+      "baseIri": "http://www.cidoc-crm.org/extensions/crmarchaeo",
+      "label": {
+        "IRI-based": "A2_Stratigraphic_Volume_Unit"
+      },
+      "attributes": [
+        "external"
+      ],
+      "comment": {
+        "undefined": "This class comprises connected portions of terrain or other solid structure on, in, or under the surface of earth or seafloor exhibiting some homogeneity of structure or substance and completely bounded by surfaces or discontinuities in substance or structure with respect to other portions of the terrain or surfaces of objects/finds.\nAn instance of A8 Stratigraphic Unit may contain physical objects. The internal continuity and the boundaries of an instance of A8 Stratigraphic Unit should be of a kind that can be attributed to a single genesis event or process and have the potential to be observed.\nOne genesis event may have created more than one SU. An instance of A8 Stratigraphic Unit is regarded to exist as long as a part of its matter is still in place with respect to a surrounding reference space such that its spatial features can be associated with effects of the genesis process of interest. Normally at least one of the surfaces (such as the lower one) from its genesis event will remain during its existence.\nThis also implies that a certain degree of coherent (“conformal”) deformation is tolerable within its time-span of existence. Therefore the place an instance of A8 Stratigraphic Unit occupies can be uniquely identified with respect to the surrounding reference space of archaeological interest."
+      }
+    }
+  ],
+  "property": [
+    {
+      "id": "2",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "15",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "17",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "20",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "23",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "28",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "34",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "39",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "40",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "45",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "46",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "48",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "52",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "53",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "57",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "60",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "63",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "64",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "65",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "66",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "67",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "68",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "70",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "72",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "73",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "74",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "75",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "77",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "82",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "85",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "86",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "96",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "62",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "99",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "97",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "101",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "102",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "104",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "105",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "107",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "108",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "109",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "110",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "111",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "112",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "114",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "98",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "117",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "118",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "120",
+      "type": "owl:DatatypeProperty"
+    },
+    {
+      "id": "123",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "124",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "125",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "126",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "127",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "128",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "129",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "130",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "131",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "132",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "133",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "134",
+      "type": "owl:DatatypeProperty"
+    },
+    {
+      "id": "136",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "138",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "139",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "140",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "141",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "142",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "143",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "144",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "145",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "146",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "147",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "148",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "150",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "151",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "152",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "153",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "58",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "156",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "157",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "158",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "159",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "160",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "161",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "162",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "163",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "59",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "165",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "166",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "167",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "168",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "169",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "170",
+      "type": "owl:DatatypeProperty"
+    },
+    {
+      "id": "172",
+      "type": "owl:disjointWith"
+    },
+    {
+      "id": "173",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "174",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "175",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "176",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "177",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "178",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "179",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "180",
+      "type": "rdfs:subClassOf"
+    }
+  ],
+  "propertyAttribute": [
+    {
+      "id": "2",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "3",
+      "range": "4"
+    },
+    {
+      "id": "15",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#P53_has_former_or_current_location",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "P53_has_former_or_current_location"
+      },
+      "attributes": [
+        "object"
+      ],
+      "domain": "16",
+      "range": "7",
+      "pos": [
+        1064.25,
+        1014.69
+      ]
+    },
+    {
+      "id": "17",
+      "iri": "https://ontome.net/ns/crmba/BP14_re-used_specific_object",
+      "baseIri": "https://ontome.net/ns/crmba",
+      "label": {
+        "IRI-based": "BP14_re-used_specific_object"
+      },
+      "attributes": [
+        "object",
+        "external"
+      ],
+      "comment": {
+        "en": "This property is used to describe an instance of a physical object that is re-used in the production of new substance that constitutes the Morphological Building Section (i.e. a Stratigraphic Building Section)"
+      },
+      "annotations": {
+        "notation": [
+          {
+            "identifier": "notation",
+            "language": "undefined",
+            "value": "BP14",
+            "type": "label"
+          }
+        ]
+      },
+      "domain": "18",
+      "range": "19",
+      "pos": [
+        -29.29,
+        -56.87
+      ]
+    },
+    {
+      "id": "20",
+      "iri": "https://ontome.net/ns/crmba/BP4_terminates_the_constituency",
+      "baseIri": "https://ontome.net/ns/crmba",
+      "label": {
+        "IRI-based": "BP4_terminates_the_constituency"
+      },
+      "attributes": [
+        "object",
+        "external"
+      ],
+      "comment": {
+        "en": "This property is used to describe the constituency (being part of) of a Stratigraphic Building Section with a Filled Morphological Building Section. The constituency ends when an entity (FMBS) is diminished by matter."
+      },
+      "annotations": {
+        "notation": [
+          {
+            "identifier": "notation",
+            "language": "undefined",
+            "value": "BP4",
+            "type": "label"
+          }
+        ]
+      },
+      "domain": "21",
+      "range": "22",
+      "pos": [
+        265.22,
+        98.98
+      ]
+    },
+    {
+      "id": "23",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "24",
+      "range": "22",
+      "pos": [
+        -70.96,
+        354.31
+      ]
+    },
+    {
+      "id": "28",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "24",
+      "range": "29",
+      "pos": [
+        17.76,
+        665.42
+      ]
+    },
+    {
+      "id": "34",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "35",
+      "range": "8",
+      "pos": [
+        944.67,
+        945.04
+      ]
+    },
+    {
+      "id": "39",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "36",
+      "range": "8",
+      "pos": [
+        1049.01,
+        660.15
+      ]
+    },
+    {
+      "id": "40",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "41",
+      "range": "29",
+      "pos": [
+        56.71,
+        649.91
+      ]
+    },
+    {
+      "id": "45",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "43",
+      "range": "8",
+      "pos": [
+        624,
+        821.31
+      ]
+    },
+    {
+      "id": "46",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "47",
+      "range": "8",
+      "pos": [
+        753.76,
+        919.05
+      ]
+    },
+    {
+      "id": "48",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "49",
+      "range": "8",
+      "pos": [
+        519.11,
+        804.29
+      ]
+    },
+    {
+      "id": "52",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "4",
+      "range": "8",
+      "pos": [
+        1036.4,
+        739.47
+      ]
+    },
+    {
+      "id": "53",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "7",
+      "range": "8",
+      "pos": [
+        1089.88,
+        828.35
+      ]
+    },
+    {
+      "id": "57",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#P4_has_time_span",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "P4_has_time_span"
+      },
+      "attributes": [
+        "object"
+      ],
+      "domain": "47",
+      "range": "35",
+      "subproperty": [
+        "58",
+        "59"
+      ],
+      "pos": [
+        848.53,
+        1159.46
+      ]
+    },
+    {
+      "id": "60",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#hasClimate",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "hasClimate"
+      },
+      "attributes": [
+        "object"
+      ],
+      "domain": "7",
+      "range": "61",
+      "superproperty": [
+        "62"
+      ],
+      "pos": [
+        1542.02,
+        926
+      ]
+    },
+    {
+      "id": "63",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "44",
+      "range": "42",
+      "pos": [
+        538.72,
+        140.56
+      ]
+    },
+    {
+      "id": "64",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "29",
+      "range": "42",
+      "pos": [
+        333.22,
+        604.08
+      ]
+    },
+    {
+      "id": "65",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "51",
+      "range": "50",
+      "pos": [
+        814.52,
+        1272.59
+      ]
+    },
+    {
+      "id": "66",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "33",
+      "range": "27"
+    },
+    {
+      "id": "67",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "32",
+      "range": "27"
+    },
+    {
+      "id": "68",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "38",
+      "range": "36",
+      "pos": [
+        1378.94,
+        444.73
+      ]
+    },
+    {
+      "id": "70",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "37",
+      "range": "36",
+      "pos": [
+        1430.04,
+        503.5
+      ]
+    },
+    {
+      "id": "72",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "27",
+      "range": "25",
+      "pos": [
+        1861.07,
+        529.84
+      ]
+    },
+    {
+      "id": "73",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "31",
+      "range": "27"
+    },
+    {
+      "id": "74",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "30",
+      "range": "27"
+    },
+    {
+      "id": "75",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "76",
+      "range": "51",
+      "pos": [
+        932.17,
+        1310.4
+      ]
+    },
+    {
+      "id": "77",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "78",
+      "range": "79",
+      "pos": [
+        1005.06,
+        -417.43
+      ]
+    },
+    {
+      "id": "82",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "6",
+      "range": "51",
+      "pos": [
+        774.85,
+        757.59
+      ]
+    },
+    {
+      "id": "85",
+      "iri": "https://ontome.net/ns/crmba/BP3_is_spatial_temporary_equal_to",
+      "baseIri": "https://ontome.net/ns/crmba",
+      "label": {
+        "IRI-based": "BP3_is_spatial_temporary_equal_to"
+      },
+      "attributes": [
+        "object",
+        "external"
+      ],
+      "comment": {
+        "en": "This property is used to relate the Spacetime Volume of two entities (Morphological Building Units and Stratigraphic Building Section). When the two STV overlap, the two entities are equal."
+      },
+      "annotations": {
+        "notation": [
+          {
+            "identifier": "notation",
+            "language": "undefined",
+            "value": "BP3",
+            "type": "label"
+          }
+        ]
+      },
+      "domain": "49",
+      "range": "49",
+      "pos": [
+        63.36,
+        1019.52
+      ]
+    },
+    {
+      "id": "86",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#P89_falls_within",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "P89_falls_within"
+      },
+      "attributes": [
+        "object"
+      ],
+      "domain": "7",
+      "range": "7",
+      "pos": [
+        1455.9,
+        833.33
+      ]
+    },
+    {
+      "id": "96",
+      "iri": "https://ontome.net/ns/crmba/BP15_is_equal_to",
+      "baseIri": "https://ontome.net/ns/crmba",
+      "label": {
+        "IRI-based": "BP15_is_equal_to"
+      },
+      "attributes": [
+        "object",
+        "external"
+      ],
+      "comment": {
+        "en": "This property is used to relate a Stratigraphic Building Section with a Morphological Building Section when the former is equal to the latter."
+      },
+      "annotations": {
+        "notation": [
+          {
+            "identifier": "notation",
+            "language": "undefined",
+            "value": "BP15",
+            "type": "label"
+          }
+        ]
+      },
+      "domain": "19",
+      "range": "24",
+      "pos": [
+        -211.42,
+        310.54
+      ]
+    },
+    {
+      "id": "62",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#P130_shows_features_of",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "P130_shows_features_of"
+      },
+      "attributes": [
+        "object"
+      ],
+      "domain": "43",
+      "range": "43",
+      "subproperty": [
+        "60",
+        "97",
+        "98"
+      ],
+      "pos": [
+        292.07,
+        1070.29
+      ]
+    },
+    {
+      "id": "99",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "21",
+      "range": "6",
+      "pos": [
+        540.25,
+        244.35
+      ]
+    },
+    {
+      "id": "97",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#hasTypicalLandscape",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "hasTypicalLandscape"
+      },
+      "attributes": [
+        "object"
+      ],
+      "domain": "7",
+      "range": "100",
+      "superproperty": [
+        "62"
+      ],
+      "pos": [
+        1576.37,
+        1013.17
+      ]
+    },
+    {
+      "id": "101",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "5",
+      "range": "6",
+      "pos": [
+        576.43,
+        257.09
+      ]
+    },
+    {
+      "id": "102",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "103",
+      "range": "51",
+      "pos": [
+        1016.91,
+        1307.74
+      ]
+    },
+    {
+      "id": "104",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "41",
+      "range": "49",
+      "pos": [
+        38.69,
+        708.09
+      ]
+    },
+    {
+      "id": "105",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "13",
+      "range": "14",
+      "pos": [
+        2290.21,
+        1171.93
+      ]
+    },
+    {
+      "id": "107",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "71",
+      "range": "14",
+      "pos": [
+        2362.63,
+        901.63
+      ]
+    },
+    {
+      "id": "108",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "18",
+      "range": "6",
+      "pos": [
+        395.34,
+        240.28
+      ]
+    },
+    {
+      "id": "109",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "87",
+      "range": "88"
+    },
+    {
+      "id": "110",
+      "iri": "https://ontome.net/ns/crmba/BP5_initiates_the_constituency",
+      "baseIri": "https://ontome.net/ns/crmba",
+      "label": {
+        "IRI-based": "BP5_initiates_the_constituency"
+      },
+      "attributes": [
+        "object",
+        "external"
+      ],
+      "comment": {
+        "en": "This property is used to describe the beginning of the constituency of a Stratigraphic Building Unit with a Morphological Building Section. This starts when substance is added to a Morphological Building Unit."
+      },
+      "annotations": {
+        "notation": [
+          {
+            "identifier": "notation",
+            "language": "undefined",
+            "value": "BP5",
+            "type": "label"
+          }
+        ]
+      },
+      "domain": "5",
+      "range": "22",
+      "pos": [
+        301.6,
+        110.92
+      ]
+    },
+    {
+      "id": "111",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "69",
+      "range": "37"
+    },
+    {
+      "id": "112",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "113",
+      "range": "37"
+    },
+    {
+      "id": "114",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#P8_took_place_on_or_within",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "P8_took_place_on_or_within"
+      },
+      "attributes": [
+        "object"
+      ],
+      "domain": "50",
+      "range": "16",
+      "pos": [
+        744.19,
+        1279.09
+      ]
+    },
+    {
+      "id": "98",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#hasEngravings",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "hasEngravings"
+      },
+      "attributes": [
+        "object"
+      ],
+      "domain": "115",
+      "range": "79",
+      "superproperty": [
+        "62"
+      ]
+    },
+    {
+      "id": "117",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "78",
+      "range": "116",
+      "pos": [
+        924.34,
+        -236.66
+      ]
+    },
+    {
+      "id": "118",
+      "iri": "https://ontome.net/ns/crmba/BP13_used_specific_object",
+      "baseIri": "https://ontome.net/ns/crmba",
+      "label": {
+        "IRI-based": "BP13_used_specific_object"
+      },
+      "attributes": [
+        "object",
+        "external"
+      ],
+      "comment": {
+        "en": "This property is used to describe an instance of a physical object that is used in the production of new substance that constitutes the Morphological Building Section (i.e. a Stratigraphic Building Section)"
+      },
+      "annotations": {
+        "notation": [
+          {
+            "identifier": "notation",
+            "language": "undefined",
+            "value": "BP13",
+            "type": "label"
+          }
+        ]
+      },
+      "domain": "18",
+      "range": "19",
+      "pos": [
+        -21.59,
+        -5.81
+      ]
+    },
+    {
+      "id": "120",
+      "iri": "http://www.w3.org/2002/07/owl#topDataProperty",
+      "baseIri": "http://www.w3.org/2002/07/owl",
+      "label": {
+        "IRI-based": "topDataProperty"
+      },
+      "attributes": [
+        "datatype",
+        "external"
+      ],
+      "domain": "121",
+      "range": "122"
+    },
+    {
+      "id": "123",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "95",
+      "range": "89"
+    },
+    {
+      "id": "124",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "94",
+      "range": "89"
+    },
+    {
+      "id": "125",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#P106_is_composed_of",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "P106_is_composed_of"
+      },
+      "attributes": [
+        "object"
+      ],
+      "domain": "79",
+      "range": "79",
+      "pos": [
+        1252.63,
+        -440.28
+      ]
+    },
+    {
+      "id": "126",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "50",
+      "range": "47",
+      "pos": [
+        678.96,
+        1300.5
+      ]
+    },
+    {
+      "id": "127",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "80",
+      "range": "81",
+      "pos": [
+        2.31,
+        -165.58
+      ]
+    },
+    {
+      "id": "128",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "91",
+      "range": "89"
+    },
+    {
+      "id": "129",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "90",
+      "range": "89"
+    },
+    {
+      "id": "130",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "93",
+      "range": "89"
+    },
+    {
+      "id": "131",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "92",
+      "range": "89"
+    },
+    {
+      "id": "132",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "25",
+      "range": "26",
+      "pos": [
+        1608.7,
+        916.95
+      ]
+    },
+    {
+      "id": "133",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "61",
+      "range": "26",
+      "pos": [
+        1597.18,
+        1015.06
+      ]
+    },
+    {
+      "id": "134",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#rockType",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "rockType",
+        "undefined": "rockType"
+      },
+      "attributes": [
+        "datatype"
+      ],
+      "comment": {
+        "undefined": "The type of rock that constitutes a certain site"
+      },
+      "domain": "121",
+      "range": "135"
+    },
+    {
+      "id": "136",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "137",
+      "range": "100"
+    },
+    {
+      "id": "138",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "100",
+      "range": "26",
+      "pos": [
+        1630.65,
+        1099.78
+      ]
+    },
+    {
+      "id": "139",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "1",
+      "range": "26",
+      "pos": [
+        1565.53,
+        1278.97
+      ]
+    },
+    {
+      "id": "140",
+      "iri": "https://ontome.net/ns/crmba/BP11_is_connected_to",
+      "baseIri": "https://ontome.net/ns/crmba",
+      "label": {
+        "IRI-based": "BP11_is_connected_to"
+      },
+      "attributes": [
+        "object",
+        "external"
+      ],
+      "comment": {
+        "en": "This property identifies the instance of B2 Morphological Building Section which is connected to another instance of B2 Morphological Building Section. The instance of E24 Physical Man Made Thing through which the connection between the two instances of B2 Morphological Building Section is made, can be recorded using the property BP11.2 is connected through."
+      },
+      "annotations": {
+        "notation": [
+          {
+            "identifier": "notation",
+            "language": "undefined",
+            "value": "BP11",
+            "type": "label"
+          }
+        ]
+      },
+      "domain": "22",
+      "range": "22",
+      "pos": [
+        173.77,
+        276.58
+      ]
+    },
+    {
+      "id": "141",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "55",
+      "range": "78",
+      "pos": [
+        797.31,
+        -673.58
+      ]
+    },
+    {
+      "id": "142",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "83",
+      "range": "78"
+    },
+    {
+      "id": "143",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#P165_incorporates",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "P165_incorporates"
+      },
+      "attributes": [
+        "object"
+      ],
+      "domain": "116",
+      "range": "79",
+      "pos": [
+        1045.76,
+        -148.74
+      ]
+    },
+    {
+      "id": "144",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "79",
+      "range": "44",
+      "pos": [
+        882.2,
+        -236.42
+      ]
+    },
+    {
+      "id": "145",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "81",
+      "range": "44",
+      "pos": [
+        412.42,
+        -218.67
+      ]
+    },
+    {
+      "id": "146",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "89",
+      "range": "78",
+      "pos": [
+        944.85,
+        -682.6
+      ]
+    },
+    {
+      "id": "147",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "116",
+      "range": "44",
+      "pos": [
+        801.47,
+        -55.65
+      ]
+    },
+    {
+      "id": "148",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "149",
+      "range": "38"
+    },
+    {
+      "id": "150",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "22",
+      "range": "41",
+      "pos": [
+        1.1,
+        361.89
+      ]
+    },
+    {
+      "id": "151",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "16",
+      "range": "43",
+      "pos": [
+        598.38,
+        1007.65
+      ]
+    },
+    {
+      "id": "152",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "42",
+      "range": "43",
+      "pos": [
+        421.46,
+        677.88
+      ]
+    },
+    {
+      "id": "153",
+      "iri": "https://ontome.net/ns/crmba/BP2_is_constituent_of",
+      "baseIri": "https://ontome.net/ns/crmba",
+      "label": {
+        "IRI-based": "BP2_is_constituent_of"
+      },
+      "attributes": [
+        "object",
+        "external"
+      ],
+      "comment": {
+        "en": "This property describes the relation between a Morphological Building Section (e.g. a wall) and any Stratigraphic Building Section. When the SBU and the MBS are equal we can use the shortcut: B5 SBU (BP2 is constituent of) B1 Built Work."
+      },
+      "annotations": {
+        "notation": [
+          {
+            "identifier": "notation",
+            "language": "undefined",
+            "value": "BP2",
+            "type": "label"
+          }
+        ]
+      },
+      "domain": "19",
+      "range": "41",
+      "pos": [
+        -170.73,
+        294.95
+      ]
+    },
+    {
+      "id": "58",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#hasConstructionTimeSpan",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "hasConstructionTimeSpan"
+      },
+      "attributes": [
+        "object"
+      ],
+      "domain": "76",
+      "range": "35",
+      "superproperty": [
+        "57"
+      ],
+      "pos": [
+        990.96,
+        1381.45
+      ]
+    },
+    {
+      "id": "156",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "56",
+      "range": "1"
+    },
+    {
+      "id": "157",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "155",
+      "range": "1"
+    },
+    {
+      "id": "158",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "106",
+      "range": "1"
+    },
+    {
+      "id": "159",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "119",
+      "range": "55"
+    },
+    {
+      "id": "160",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "54",
+      "range": "55"
+    },
+    {
+      "id": "161",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "154",
+      "range": "1"
+    },
+    {
+      "id": "162",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "0",
+      "range": "1"
+    },
+    {
+      "id": "163",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#P129_is_about",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "P129_is_about"
+      },
+      "attributes": [
+        "object"
+      ],
+      "domain": "116",
+      "range": "8",
+      "pos": [
+        904.82,
+        371.67
+      ]
+    },
+    {
+      "id": "59",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#hasUsageTimeSpan",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "hasUsageTimeSpan"
+      },
+      "attributes": [
+        "object"
+      ],
+      "domain": "103",
+      "range": "35",
+      "superproperty": [
+        "57"
+      ],
+      "pos": [
+        1076.98,
+        1378.71
+      ]
+    },
+    {
+      "id": "165",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "9",
+      "range": "7"
+    },
+    {
+      "id": "166",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "10",
+      "range": "7"
+    },
+    {
+      "id": "167",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "11",
+      "range": "7"
+    },
+    {
+      "id": "168",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "12",
+      "range": "7"
+    },
+    {
+      "id": "169",
+      "iri": "https://ontome.net/ns/crmba/BP1_is_section_of",
+      "baseIri": "https://ontome.net/ns/crmba",
+      "label": {
+        "IRI-based": "BP1_is_section_of"
+      },
+      "attributes": [
+        "object",
+        "external"
+      ],
+      "comment": {
+        "en": "This property is used to link the Morphological Building Sections that are part of a Built Work"
+      },
+      "annotations": {
+        "notation": [
+          {
+            "identifier": "notation",
+            "language": "undefined",
+            "value": "BP1",
+            "type": "label"
+          }
+        ]
+      },
+      "domain": "22",
+      "range": "41",
+      "pos": [
+        -94.76,
+        298.14
+      ]
+    },
+    {
+      "id": "170",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#Link",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "Link",
+        "undefined": "Link"
+      },
+      "attributes": [
+        "datatype"
+      ],
+      "comment": {
+        "undefined": "The link of a digital object"
+      },
+      "domain": "89",
+      "range": "164"
+    },
+    {
+      "id": "172",
+      "label": "Disjoint With",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "13",
+      "range": "71"
+    },
+    {
+      "id": "173",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#P21_had_general_purpose",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "P21_had_general_purpose"
+      },
+      "attributes": [
+        "object"
+      ],
+      "domain": "41",
+      "range": "80",
+      "pos": [
+        -163.88,
+        242.73
+      ]
+    },
+    {
+      "id": "174",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#P14_carried_out_by",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "P14_carried_out_by"
+      },
+      "attributes": [
+        "object"
+      ],
+      "domain": "51",
+      "range": "36",
+      "pos": [
+        1093.72,
+        839.99
+      ]
+    },
+    {
+      "id": "175",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "19",
+      "range": "171"
+    },
+    {
+      "id": "176",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "84",
+      "range": "16"
+    },
+    {
+      "id": "177",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "14",
+      "range": "100",
+      "pos": [
+        2019.64,
+        1046.36
+      ]
+    },
+    {
+      "id": "178",
+      "iri": "http://www.semanticweb.org/int-act-project/kavala-ontology#P198_holds_or_supports",
+      "baseIri": "http://www.semanticweb.org/int-act-project/kavala-ontology",
+      "label": {
+        "IRI-based": "P198_holds_or_supports"
+      },
+      "attributes": [
+        "object"
+      ],
+      "domain": "16",
+      "range": "16",
+      "pos": [
+        666.07,
+        1207.17
+      ]
+    },
+    {
+      "id": "179",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "29",
+      "range": "16",
+      "pos": [
+        510.14,
+        933.84
+      ]
+    },
+    {
+      "id": "180",
+      "label": "Subclass of",
+      "attributes": [
+        "anonymous",
+        "object"
+      ],
+      "domain": "26",
+      "range": "16",
+      "pos": [
+        1118.53,
+        1101.29
+      ]
+    }
+  ]
+}

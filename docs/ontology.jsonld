@@ -1,0 +1,1541 @@
+[ {
+  "@id" : "http://purl.org/dc/terms/creator",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
+  "@id" : "http://purl.org/dc/terms/language",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
+  "@id" : "http://purl.org/dc/terms/license",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
+  "@id" : "http://purl.org/dc/terms/title",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
+  "@id" : "http://www.cidoc-crm.org/cidoc-crm/CRMsci/S20_Rigid_Physical_Feature",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "This class comprises identifiable features that are physically attached in an integral way to particular physical objects. An instance of S20 Physical Feature also represents the place it occupies with respect to the surrounding matter. More precisely, it is the maximal real volume in space that an instance of S20 Physical Feature is occupying during its lifetime with respect to the default reference space relative to which the feature is at rest. In cases of features on or in the surface of earth, the default reference is typically fixed to the closer environment of the tectonic plate or sea floor. In cases of features on mobile objects, the reference space is typically fixed to the geometry of the bearing object.\nInstances of E26 Physical Feature share many of the attributes of instances of E19 Physical Object. They may have a one-, two- or three-dimensional geometric extent, but there are no natural borders that separate them completely in an objective way from the carrier objects. For example, a doorway is a feature but the door itself, being attached by hinges, is not.\nInstances of E26 Physical Feature can be features in a narrower sense, such as scratches, holes, reliefs, surface colors, reflection zones in an opal crystal or a density change in a piece of wood. In the wider sense, they are portions of particular objects with partially imaginary borders, such as the core of the Earth, an area of property on the surface of the Earth, a landscape or the head of a contiguous marble statue. They can be measured and dated, and it is sometimes possible to state who or what is or was responsible for them. They cannot be separated from the carrier object, but a segment of the carrier object may be identified (or sometimes removed) carrying the complete feature.\nThis definition coincides with the definition of \"fiat objects\" (Smith and Varzi, 2000, pp.401-420), with the exception of aggregates of “bona fide objects”."
+  } ]
+}, {
+  "@id" : "http://www.cidoc-crm.org/cidoc-crm/E92_Spacetime_Volume",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E1_CRM_Entity"
+  } ]
+}, {
+  "@id" : "http://www.cidoc-crm.org/extensions/crmarchaeo/A2_Stratigraphic_Volume_Unit",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "This class comprises connected portions of terrain or other solid structure on, in, or under the surface of earth or seafloor exhibiting some homogeneity of structure or substance and completely bounded by surfaces or discontinuities in substance or structure with respect to other portions of the terrain or surfaces of objects/finds.\nAn instance of A8 Stratigraphic Unit may contain physical objects. The internal continuity and the boundaries of an instance of A8 Stratigraphic Unit should be of a kind that can be attributed to a single genesis event or process and have the potential to be observed.\nOne genesis event may have created more than one SU. An instance of A8 Stratigraphic Unit is regarded to exist as long as a part of its matter is still in place with respect to a surrounding reference space such that its spatial features can be associated with effects of the genesis process of interest. Normally at least one of the surfaces (such as the lower one) from its genesis event will remain during its existence.\nThis also implies that a certain degree of coherent (“conformal”) deformation is tolerable within its time-span of existence. Therefore the place an instance of A8 Stratigraphic Unit occupies can be uniquely identified with respect to the surrounding reference space of archaeological interest."
+  } ]
+}, {
+  "@id" : "http://www.co-ode.org/ontologies/ont.owl#E28_Conceptual_Object",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E71_Human-Made_Thing"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Ontology" ],
+  "http://purl.org/dc/terms/creator" : [ {
+    "@value" : "INT-ACT UÉvora Team"
+  } ],
+  "http://purl.org/dc/terms/license" : [ {
+    "@value" : "https://creativecommons.org/licenses/by/4.0/"
+  } ],
+  "http://purl.org/dc/terms/title" : [ {
+    "@value" : "Kavala (Urban Heritage Ontology)"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "This ontology makes use of CRMba, an extension of CIDOC-CRM designed to capture the stratigraphic and morphological changes of standing buildings over time."
+  } ],
+  "http://www.w3.org/2002/07/owl#versionIRI" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#1425",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E52_TimeSpan"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#1520–1530",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E52_TimeSpan"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#1530s",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E52_TimeSpan"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#1780–1790",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E52_TimeSpan"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#3DModel",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "3D model files"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "3D Model"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E31_Document"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#40.933333,_24.4",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Coordinates"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#App",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "A software application designed to guide or assist users, often in cultural or educational contexts"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "App"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E31_Document"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Aqueduct",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/kavala-ontology#P21_had_general_purpose" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Aqueduct_Water_Function"
+  } ],
+  "http://www.semanticweb.org/int-act-project/kavala-ontology#P53_has_former_or_current_location" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Panagia_Old_Town"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Historical_Site"
+  }, {
+    "@id" : "https://ontome.net/ns/crmba/B1_Built_Work"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Aqueduct_Arches",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://ontome.net/ns/crmba/B2_Morphological_Building_Section"
+  } ],
+  "https://ontome.net/ns/crmba/BP1_is_section_of" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Aqueduct"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Aqueduct_Openings",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://ontome.net/ns/crmba/B4_Empty_Morphological_Building_Section"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Aqueduct_Ottoman_Addition",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E79_Part_Addition"
+  } ],
+  "https://ontome.net/ns/crmba/BP5_initiates_the_constituency" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Aqueduct_Arches"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Aqueduct_Ottoman_Phase",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://ontome.net/ns/crmba/B5_Stratigraphic_Building_Unit"
+  } ],
+  "https://ontome.net/ns/crmba/BP2_is_constituent_of" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Aqueduct"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Aqueduct_Pillars",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://ontome.net/ns/crmba/B3_Filled_Morphological_Building_Section"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Aqueduct_Roman_Phase",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://ontome.net/ns/crmba/B5_Stratigraphic_Building_Unit"
+  } ],
+  "https://ontome.net/ns/crmba/BP2_is_constituent_of" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Aqueduct"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Aqueduct_Water_Function",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Purpose"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Audio",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "Audio files"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "Audio"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E31_Document"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#BirdSounds",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "Bird Sounds"
+  }, {
+    "@value" : "Sounds of birds chirping"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#NaturalSoundscape"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Climate",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "A feature regarding weather conditions"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "Climate"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E26_Physical_Feature"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Construction",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "The construction of a specific site"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "Construction"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E7_Activity"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Construction_of_Aqueduct",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/kavala-ontology#P14_carried_out_by" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Pargali_Ibrahim_Pasha"
+  }, {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Suleiman_the_Magnificent"
+  } ],
+  "http://www.semanticweb.org/int-act-project/kavala-ontology#hasConstructionTimeSpan" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#1520–1530"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Construction"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Construction_of_Halil_Bey_Mosque",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/kavala-ontology#P14_carried_out_by" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Halil_Bey"
+  } ],
+  "http://www.semanticweb.org/int-act-project/kavala-ontology#hasConstructionTimeSpan" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#1530s"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Construction"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Construction_of_Kavala_Fortress",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/kavala-ontology#hasConstructionTimeSpan" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#1425"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Construction"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Construction_of_Mehmet_Ali_Pasha_House",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/kavala-ontology#P14_carried_out_by" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Mehmet_Ali_Pasha"
+  } ],
+  "http://www.semanticweb.org/int-act-project/kavala-ontology#hasConstructionTimeSpan" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#1780–1790"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Construction"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Coordinates",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "A specific location in space"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "Coordinates"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E94_Space_Primitive"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#CulturalHeritageSite",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "A place of significance recognised for its enduring cultural, symbolic, or historical\nvalue"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "Cultural Heritage Site"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E27_Site"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#CulturalLandscape",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "A landscape containing features made by humans. It can be protected as a cultural heritage site"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "Cultural Landscape"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Landscape"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#CulturalLandscapeSite",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "A landscape that has been shaped or symbolically interpreted through cultural practices, beliefs, or artistic representation"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "Cultural Landscape Site"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E27_Site"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Demonstrator",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "A prototype or tool created to showcase a concept or functionality"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "Demonstrator"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E73_Information_Object"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#District",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "A subdivision of a region that can encompass multiple municipalities within boundaries"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "District"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E53_Place"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E11_Modification",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E7_Activity"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E12_Production",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E11_Modification"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E18_Physical_Thing",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E70_Thing"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E19_Physical_Object",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E18_Physical_Thing"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E1_CRM_Entity",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E21_Person",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E39_Actor"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E24_Physical_Human-Made_Thing",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E18_Physical_Thing"
+  }, {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E71_Human-Made_Thing"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E26_Physical_Feature",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E18_Physical_Thing"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E27_Site",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E26_Physical_Feature"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E2_Temporal_Entity",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E1_CRM_Entity"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E31_Document",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E73_Information_Object"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E33_Linguistic_Object",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E73_Information_Object"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E39_Actor",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E1_CRM_Entity"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E4_Period",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E2_Temporal_Entity"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E52_TimeSpan",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E1_CRM_Entity"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E53_Place",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E1_CRM_Entity"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E55_Type",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.co-ode.org/ontologies/ont.owl#E28_Conceptual_Object"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E70_Thing",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E1_CRM_Entity"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E71_Human-Made_Thing",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E70_Thing"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E73_Information_Object",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E89_Propositional_Object"
+  }, {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E90_Symbolic_Object"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E74_Group",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E39_Actor"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E79_Part_Addition",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E11_Modification"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E7_Activity",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E4_Period"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E80_Part_Removal",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E11_Modification"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E89_Propositional_Object",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.co-ode.org/ontologies/ont.owl#E28_Conceptual_Object"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E90_Symbolic_Object",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.co-ode.org/ontologies/ont.owl#E28_Conceptual_Object"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E94_Space_Primitive",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E1_CRM_Entity"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Eastern_Macedonia_and_Thrace",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/kavala-ontology#hasClimate" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Mediterrenean_Climate"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Region"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Fortress_Bastion",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://ontome.net/ns/crmba/B3_Filled_Morphological_Building_Section"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Fortress_Byzantine_Destruction",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E80_Part_Removal"
+  } ],
+  "https://ontome.net/ns/crmba/BP4_terminates_the_constituency" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Fortress_Walls"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Fortress_Byzantine_Phase",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://ontome.net/ns/crmba/B5_Stratigraphic_Building_Unit"
+  } ],
+  "https://ontome.net/ns/crmba/BP2_is_constituent_of" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Kavala_Fortress"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Fortress_Gates",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://ontome.net/ns/crmba/B4_Empty_Morphological_Building_Section"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Fortress_Heritage_Function",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Purpose"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Fortress_Military_Function",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Purpose"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Fortress_Ottoman_Addition",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E79_Part_Addition"
+  } ],
+  "https://ontome.net/ns/crmba/BP5_initiates_the_constituency" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Fortress_Walls"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Fortress_Ottoman_Phase",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://ontome.net/ns/crmba/B5_Stratigraphic_Building_Unit"
+  } ],
+  "https://ontome.net/ns/crmba/BP2_is_constituent_of" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Kavala_Fortress"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Fortress_Towers",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://ontome.net/ns/crmba/B3_Filled_Morphological_Building_Section"
+  } ],
+  "https://ontome.net/ns/crmba/BP1_is_section_of" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Kavala_Fortress"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Fortress_Walls",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://ontome.net/ns/crmba/B2_Morphological_Building_Section"
+  } ],
+  "https://ontome.net/ns/crmba/BP1_is_section_of" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Kavala_Fortress"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Halil_Bey",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Patron/Promoter"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Halil_Bey_Mosque",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/kavala-ontology#P21_had_general_purpose" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Mosque_Cultural_Function"
+  }, {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Mosque_Music_Function"
+  }, {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Mosque_Religious_Function"
+  } ],
+  "http://www.semanticweb.org/int-act-project/kavala-ontology#P53_has_former_or_current_location" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Panagia_Old_Town"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Historical_Site"
+  }, {
+    "@id" : "https://ontome.net/ns/crmba/B1_Built_Work"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Historical_Site",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "A place of significance recognised for its historical value"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "Historical Site"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E27_Site"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#House_Construction_Addition",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E79_Part_Addition"
+  } ],
+  "https://ontome.net/ns/crmba/BP5_initiates_the_constituency" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#House_Selamlik"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#House_Doorways",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://ontome.net/ns/crmba/B4_Empty_Morphological_Building_Section"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#House_Hamam",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://ontome.net/ns/crmba/B3_Filled_Morphological_Building_Section"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#House_Harem",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://ontome.net/ns/crmba/B2_Morphological_Building_Section"
+  } ],
+  "https://ontome.net/ns/crmba/BP1_is_section_of" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Mehmet_Ali_Pasha_House"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#House_Museum_Function",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Purpose"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#House_Residential_Function",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Purpose"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#House_Selamlik",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://ontome.net/ns/crmba/B2_Morphological_Building_Section"
+  } ],
+  "https://ontome.net/ns/crmba/BP11_is_connected_to" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#House_Harem"
+  } ],
+  "https://ontome.net/ns/crmba/BP1_is_section_of" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Mehmet_Ali_Pasha_House"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Image",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "Image files"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "Image"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E31_Document"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Institution",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "An organised body responsible for research, preservation, or management of cultural/natural heritage"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "Institution"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E74_Group"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Interview",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "Conversations capturing personal or collective testimonies"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "Interview"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E33_Linguistic_Object"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Kavala_Fortress",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/kavala-ontology#P21_had_general_purpose" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Fortress_Heritage_Function"
+  }, {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Fortress_Military_Function"
+  } ],
+  "http://www.semanticweb.org/int-act-project/kavala-ontology#P53_has_former_or_current_location" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Panagia_Old_Town"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Historical_Site"
+  }, {
+    "@id" : "https://ontome.net/ns/crmba/B1_Built_Work"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Kavala_Municipality",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/kavala-ontology#P89_falls_within" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Eastern_Macedonia_and_Thrace"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Municipality"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Landscape",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "Landscape includes physical and natural elements, as well as human elements such as built structures"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "Landscape"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E26_Physical_Feature"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Link",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "The link of a digital object"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E31_Document"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "Link"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#anyURI"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Mediterrenean_Climate",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Climate"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Mehmet_Ali_Pasha",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Patron/Promoter"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Mehmet_Ali_Pasha_House",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/kavala-ontology#P21_had_general_purpose" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#House_Museum_Function"
+  }, {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#House_Residential_Function"
+  } ],
+  "http://www.semanticweb.org/int-act-project/kavala-ontology#P53_has_former_or_current_location" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Panagia_Old_Town"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Historical_Site"
+  }, {
+    "@id" : "https://ontome.net/ns/crmba/B1_Built_Work"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Mosque_Church_Phase",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://ontome.net/ns/crmba/B5_Stratigraphic_Building_Unit"
+  } ],
+  "https://ontome.net/ns/crmba/BP2_is_constituent_of" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Halil_Bey_Mosque"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Mosque_Church_Removal",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E80_Part_Removal"
+  } ],
+  "https://ontome.net/ns/crmba/BP4_terminates_the_constituency" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Mosque_Prayer_Space"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Mosque_Cultural_Function",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Purpose"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Mosque_Dome",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://ontome.net/ns/crmba/B2_Morphological_Building_Section"
+  } ],
+  "https://ontome.net/ns/crmba/BP1_is_section_of" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Halil_Bey_Mosque"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Mosque_Entrance",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://ontome.net/ns/crmba/B4_Empty_Morphological_Building_Section"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Mosque_Minaret_Base",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://ontome.net/ns/crmba/B3_Filled_Morphological_Building_Section"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Mosque_Minaret_Removal",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E80_Part_Removal"
+  } ],
+  "https://ontome.net/ns/crmba/BP4_terminates_the_constituency" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Mosque_Minaret_Base"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Mosque_Minaret_SBU",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://ontome.net/ns/crmba/B5_Stratigraphic_Building_Unit"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Mosque_Music_Function",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Purpose"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Mosque_Ottoman_Addition",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E79_Part_Addition"
+  } ],
+  "https://ontome.net/ns/crmba/BP5_initiates_the_constituency" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Mosque_Prayer_Space"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Mosque_Ottoman_Phase",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://ontome.net/ns/crmba/B5_Stratigraphic_Building_Unit"
+  } ],
+  "https://ontome.net/ns/crmba/BP2_is_constituent_of" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Halil_Bey_Mosque"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Mosque_Prayer_Space",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://ontome.net/ns/crmba/B2_Morphological_Building_Section"
+  } ],
+  "https://ontome.net/ns/crmba/BP1_is_section_of" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Halil_Bey_Mosque"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Mosque_Religious_Function",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Purpose"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Municipality",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "The second-level administrative division after the district, with its own jurisdiction and local government"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "Municipality"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E53_Place"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Narrative",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "A story/saying that transmits meaning, sentiments and significant memories of a specific place"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "Narrative"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E33_Linguistic_Object"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#NaturalLandscape",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "The natural landscape of a region"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "Natural Landscape"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Landscape"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#NaturalSoundscape",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "Sounds of nature in its characteristic environment"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "Natural Soundscape"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Soundscape"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#OcupationOrUsage",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "The human usage or inhabitation of a site over a period of time"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "Occupation or Usage"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E7_Activity"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#OtherSounds",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "Different sounds besides the main ones"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "Other sounds"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#NaturalSoundscape"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Overseer",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "An individual responsible for supervising or directing the execution of a construction on behalf of a patron"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "Overseer"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E21_Person"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#P106_is_composed_of",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E90_Symbolic_Object"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E90_Symbolic_Object"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#P129_is_about",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E89_Propositional_Object"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E1_CRM_Entity"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#P130_shows_features_of",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E70_Thing"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E70_Thing"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#P14_carried_out_by",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E7_Activity"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E39_Actor"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#P165_incorporates",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E89_Propositional_Object"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E90_Symbolic_Object"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#P198_holds_or_supports",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E18_Physical_Thing"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E18_Physical_Thing"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#P21_had_general_purpose",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://ontome.net/ns/crmba/B1_Built_Work"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Purpose"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#P4_has_time_span",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E2_Temporal_Entity"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E52_TimeSpan"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#P53_has_former_or_current_location",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E18_Physical_Thing"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E53_Place"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#P89_falls_within",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E53_Place"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E53_Place"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#P8_took_place_on_or_within",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E4_Period"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E18_Physical_Thing"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Panagia_Old_Town",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/kavala-ontology#P89_falls_within" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Kavala_Municipality"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#CulturalHeritageSite"
+  }, {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Historical_Site"
+  }, {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#TouristicSite"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Pargali_Ibrahim_Pasha",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Overseer"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Parish",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "A minor administrative division, sub part of Municipalities"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "Parish"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E53_Place"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Patron/Promoter",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "An individual that funds, comissions or sponsors the construction of a site"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "Patron/Promoter"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E21_Person"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Purpose",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "Used to specify the function of a specific historical site"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "Purpose"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E55_Type"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Region",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "A geographical unit that can aggregate multiple districts"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "Region"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E53_Place"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#RuralLandscape",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "A field characterized by green areas with diverse vegetation"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "Rural Landscape"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#CulturalLandscape"
+  } ],
+  "http://www.w3.org/2002/07/owl#disjointWith" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#UrbanLandscape"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#SoundsOfTheTreeBranches",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "The sounds of tree Branches moving"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "Tree Branch sounds"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#NaturalSoundscape"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#SoundsOfTheWindBlowing",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "The sounds of the wind blowing"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "Wind blowing sounds"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#NaturalSoundscape"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Soundscape",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "Set of sounds typical from an environment"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "Soundscape"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E26_Physical_Feature"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#SpiritualOrRitualSite",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "A natural or designated location historically or symbolically associated with ritualistic, spiritual, or religious practices"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "Spiritual or Ritual Site"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E27_Site"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Suleiman_the_Magnificent",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Patron/Promoter"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Text",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "The written files of the interviews"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "Text"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E31_Document"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#TouristicSite",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "A natural or cultural location open to\nthe public for recreational, educational,\nor aesthetic purposes"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "Touristic Site"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E27_Site"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#UrbanLandscape",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "This type of landscape refers to a space like a city that contains physical and visual elements built by humans"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "Urban Landscape"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#CulturalLandscape"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Video",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "Video files"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "Video"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E31_Document"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#hasClimate",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E53_Place"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Climate"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#P130_shows_features_of"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#hasConstructionTimeSpan",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Construction"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E52_TimeSpan"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#P4_has_time_span"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#hasEngravings",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E90_Symbolic_Object"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#P130_shows_features_of"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#hasTypicalLandscape",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E53_Place"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Landscape"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#P130_shows_features_of"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#hasUsageTimeSpan",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#OcupationOrUsage"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E52_TimeSpan"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#P4_has_time_span"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#rockType",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "The type of rock that constitutes a certain site"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "rockType"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
+  } ]
+}, {
+  "@id" : "http://www.w3.org/2004/02/skos/core#Concept",
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "Concept(Intangible_Feature)"
+  } ]
+}, {
+  "@id" : "http://www.w3.org/2004/02/skos/core#notation",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
+  "@id" : "https://ontome.net/ns/crmba/B1_Built_Work",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "This class comprises instances of man-made things such as freestanding buildings, components of buildings, and complexes of buildings. It refers to man-made environments, typically large enough for humans to enter, serving a practical purpose, being relatively permanent and stable (AAT). Instances of built works are composed of parts that share an aspect of role, which often perform a distinct function."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.cidoc-crm.org/cidoc-crm/E92_Spacetime_Volume"
+  }, {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E24_Physical_Human-Made_Thing"
+  } ]
+}, {
+  "@id" : "https://ontome.net/ns/crmba/B2_Morphological_Building_Section",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "This class comprises instances of man-made things that are considered functional units for the whole building (e.g. rooms, foundations, roof, and so forth). A B2 is a geometric feature with volume and is a Spacetime Volume (E92). A B2 is composed of (P46) parts that are completely filled with matter (B3 Filled Morphological Building Section), which confines (AP12) empty spaces (B4 Empty Morphological Building Section) that are the result of the intentional disposition of a set of B3."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "https://ontome.net/ns/crmba/B1_Built_Work"
+  } ]
+}, {
+  "@id" : "https://ontome.net/ns/crmba/B3_Filled_Morphological_Building_Section",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "This class comprises instances of man-made things that are completely filled with matter. Instances of Filled Morphological Building Section are components of the functional units of a built work. These elements like walls, floors and ceilings have properties such as dimensions, material etc. The intentional disposition of a set of B3 defines portions of space that are completely void, e.g. a window, a doorway and so forth."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E24_Physical_Human-Made_Thing"
+  }, {
+    "@id" : "https://ontome.net/ns/crmba/B2_Morphological_Building_Section"
+  } ]
+}, {
+  "@id" : "https://ontome.net/ns/crmba/B4_Empty_Morphological_Building_Section",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "This class comprises identifiable features that are physically attached to particular physical objects. Instances of B4 Empty Morphological Building Section are components of the functional units that form a built work.\nExample of B4 are the empty spaces that are formed by their surrounding walls, floors and ceiling. Empty spaces are fundamental elements in modelling environments like BIM that need to have explicit space objects where the spaces are formed by the surrounding objects (Underwood et al. 2009). Instances of B4 are portions of the space resulting from the intentional disposition in the space of a set of Filled Morphological Building Sections. The void space must be intentionally obtained to serve a function for the building."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.cidoc-crm.org/cidoc-crm/CRMsci/S20_Rigid_Physical_Feature"
+  } ]
+}, {
+  "@id" : "https://ontome.net/ns/crmba/B5_Stratigraphic_Building_Unit",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "This class comprises instances of physical things that represents the minimal construction unit of a built work. The B5 Stratigraphic Building Unit is a constituent part of a B2 Morphological Building Section. The Stratigraphic Building Unit (B5) represents a single evidence of human activity intentionally performed on the building: e.g. the presence of mortar, vestments or any of the discontinuities of matter that can be observed on a wall surface. The term constituency is used within the model with the meaning: “the status of being a constituent part”.\nInstances of Stratigraphic Building Unit are, for example, a single wall or the various architectonic components that constitute the Morphologic Building Section."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.cidoc-crm.org/extensions/crmarchaeo/A2_Stratigraphic_Volume_Unit"
+  } ]
+}, {
+  "@id" : "https://ontome.net/ns/crmba/BP11_is_connected_to",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "This property identifies the instance of B2 Morphological Building Section which is connected to another instance of B2 Morphological Building Section. The instance of E24 Physical Man Made Thing through which the connection between the two instances of B2 Morphological Building Section is made, can be recorded using the property BP11.2 is connected through."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://ontome.net/ns/crmba/B2_Morphological_Building_Section"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://ontome.net/ns/crmba/B2_Morphological_Building_Section"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#notation" : [ {
+    "@value" : "BP11"
+  } ]
+}, {
+  "@id" : "https://ontome.net/ns/crmba/BP13_used_specific_object",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "This property is used to describe an instance of a physical object that is used in the production of new substance that constitutes the Morphological Building Section (i.e. a Stratigraphic Building Section)"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E12_Production"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://ontome.net/ns/crmba/B5_Stratigraphic_Building_Unit"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#notation" : [ {
+    "@value" : "BP13"
+  } ]
+}, {
+  "@id" : "https://ontome.net/ns/crmba/BP14_re-used_specific_object",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "This property is used to describe an instance of a physical object that is re-used in the production of new substance that constitutes the Morphological Building Section (i.e. a Stratigraphic Building Section)"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E12_Production"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://ontome.net/ns/crmba/B5_Stratigraphic_Building_Unit"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#notation" : [ {
+    "@value" : "BP14"
+  } ]
+}, {
+  "@id" : "https://ontome.net/ns/crmba/BP15_is_equal_to",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "This property is used to relate a Stratigraphic Building Section with a Morphological Building Section when the former is equal to the latter."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://ontome.net/ns/crmba/B5_Stratigraphic_Building_Unit"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://ontome.net/ns/crmba/B3_Filled_Morphological_Building_Section"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#notation" : [ {
+    "@value" : "BP15"
+  } ]
+}, {
+  "@id" : "https://ontome.net/ns/crmba/BP1_is_section_of",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "This property is used to link the Morphological Building Sections that are part of a Built Work"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://ontome.net/ns/crmba/B2_Morphological_Building_Section"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://ontome.net/ns/crmba/B1_Built_Work"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#notation" : [ {
+    "@value" : "BP1"
+  } ]
+}, {
+  "@id" : "https://ontome.net/ns/crmba/BP2_is_constituent_of",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "This property describes the relation between a Morphological Building Section (e.g. a wall) and any Stratigraphic Building Section. When the SBU and the MBS are equal we can use the shortcut: B5 SBU (BP2 is constituent of) B1 Built Work."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://ontome.net/ns/crmba/B5_Stratigraphic_Building_Unit"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://ontome.net/ns/crmba/B1_Built_Work"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#notation" : [ {
+    "@value" : "BP2"
+  } ]
+}, {
+  "@id" : "https://ontome.net/ns/crmba/BP3_is_spatial_temporary_equal_to",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "This property is used to relate the Spacetime Volume of two entities (Morphological Building Units and Stratigraphic Building Section). When the two STV overlap, the two entities are equal."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.cidoc-crm.org/cidoc-crm/E92_Spacetime_Volume"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.cidoc-crm.org/cidoc-crm/E92_Spacetime_Volume"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#notation" : [ {
+    "@value" : "BP3"
+  } ]
+}, {
+  "@id" : "https://ontome.net/ns/crmba/BP4_terminates_the_constituency",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "This property is used to describe the constituency (being part of) of a Stratigraphic Building Section with a Filled Morphological Building Section. The constituency ends when an entity (FMBS) is diminished by matter."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E80_Part_Removal"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://ontome.net/ns/crmba/B2_Morphological_Building_Section"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#notation" : [ {
+    "@value" : "BP4"
+  } ]
+}, {
+  "@id" : "https://ontome.net/ns/crmba/BP5_initiates_the_constituency",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "This property is used to describe the beginning of the constituency of a Stratigraphic Building Unit with a Morphological Building Section. This starts when substance is added to a Morphological Building Unit."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#E79_Part_Addition"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://ontome.net/ns/crmba/B2_Morphological_Building_Section"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#notation" : [ {
+    "@value" : "BP5"
+  } ]
+} ]
